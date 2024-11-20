@@ -38,4 +38,12 @@ val f1: Double => Double = x => -x * x + 8 * x - 12
 ```
 ![image](https://github.com/user-attachments/assets/f222bd57-8131-4a93-a06d-091594ff2244)
 
+ ```scala
+val funcion2 = (x: Double) => 3 * x * x
+```
+![image](https://github.com/user-attachments/assets/08625e66-a336-411a-b74f-fd685a48e4e9)
+
+ ```scala
+val funcion3 = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4)
+```
 
