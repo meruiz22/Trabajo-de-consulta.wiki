@@ -23,9 +23,19 @@ Los parámetros que que recibe la función es una función y dos valores de tipo
 
  ```scala
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
-  val h = (b - a) / 6.0
   val xar = (a + b) / 2.0
-  h * (f(a) + 4 * f(xar) + f(b))
+  (b - a)* (f(a) + 4 * f(xar) + f(b))/6.0
 }
 ```
+
+2. Aproxima el valor de las siguientes integrales definidas usando la función
+integracion creada en el paso 1.
+
+![image](https://github.com/user-attachments/assets/b055347a-f14d-4e04-8d2e-390302be8792)
+
+ ```scala
+val f1: Double => Double = x => -x * x + 8 * x - 12
+}
+```
+
 
