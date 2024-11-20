@@ -46,4 +46,8 @@ val funcion2 = (x: Double) => 3 * x * x
  ```scala
 val funcion3 = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4)
 ```
+![image](https://github.com/user-attachments/assets/c1901d28-be17-4cfe-ba47-15559342d79c)
+ ```scala
+val funcion4 = (x: Double) => (2 * x + 1) / (x * x + x)
+```
 
