@@ -35,7 +35,7 @@ integracion creada en el paso 1.
 
  ```scala
 val f1: Double => Double = x => -x * x + 8 * x - 12
-}
 ```
+![image](https://github.com/user-attachments/assets/f222bd57-8131-4a93-a06d-091594ff2244)
 
 
