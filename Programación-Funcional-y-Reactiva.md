@@ -95,7 +95,6 @@ val error1 = calcularError(7.33, resultado1)
 val funcion2 = (x: Double) => 3 * x * x
 val resultado2 = integracion(funcion2, 0.0, 2.0)
 val error2 = calcularError(8.0, resultado2)
-println(f"Integral 2: Aproximación = $resultado2%.5f, Error = $error2%.5f")
 
 val funcion3 = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4)
 val resultado3 = integracion(funcion3, -1.0, 1.0)
