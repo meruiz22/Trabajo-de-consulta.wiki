@@ -95,39 +95,55 @@ def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
  ```scala
 // Integración Simpson 1/3
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  //val h = (b - a) / 6.0
   val xar = (a + b) / 2.0
   (b - a)* (f(a) + 4 * f(xar) + f(b))/6.0
 }
 
+// Función para calcular el error
 def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
   math.abs(valorEsperado - valorObtenido)
 }
 
-val funcion1 = (x: Double) => -x * x + 8 * x - 12
+
+// Integral 1: ∫_3^5 (-x^2 + 8x - 12) dx
+val funcion1: Double => Double = (x: Double) => -x * x + 8 * x - 12
 val resultado1 = integracion(funcion1, 3.0, 5.0)
 val error1 = calcularError(7.33, resultado1)
 
-val funcion2 = (x: Double) => 3 * x * x
+
+// Integral 2: ∫_0^2 3x^2 dx
+val funcion2 : Double => Double = (x: Double) => 3 * x * x
 val resultado2 = integracion(funcion2, 0.0, 2.0)
 val error2 = calcularError(8.0, resultado2)
 
-val funcion3 = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4)
+
+// Integral 3: ∫_-1^1 (x + 2x^2 - x^3 + 5x^4) dx
+val funcion3 : Double => Double = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4)
 val resultado3 = integracion(funcion3, -1.0, 1.0)
 val error3 = calcularError(3.333, resultado3)
 
-val funcion4 = (x: Double) => (2 * x + 1) / (x * x + x)
+
+// Integral 4: ∫_1^2 (2x + 1) / (x^2 + x) dx
+val funcion4 : Double => Double = (x: Double) => (2 * x + 1) / (x * x + x)
 val resultado4 = integracion(funcion4, 1.0, 2.0)
 val error4 = calcularError(1.09861, resultado4)
 
-val funcion5 = (x: Double) => Math.exp(x)
+
+// Integral 5: ∫_0^1 e^x dx
+val funcion5 : Double => Double = (x: Double) => Math.exp(x)
 val resultado5 = integracion(funcion5, 0.0, 1.0)
 val error5 = calcularError(1.71828, resultado5)
 
-val funcion6 = (x: Double) => 1 / (x - 1)
+
+// Integral 6: ∫_2^3 1 / (x - 1) dx
+val funcion6 : Double => Double = (x: Double) => 1 / (x - 1)
 val resultado6 = integracion(funcion6, 2.0, 3.0)
 val error6 = calcularError(0.828427, resultado6)
 
-val funcion7 = (x: Double) => 1 / (1 + x * x)
+
+// Integral 7: ∫_0^1 1 / (1 + x^2) dx
+val funcion7 : Double => Double = (x: Double) => 1 / (1 + x * x)
 val resultado7 = integracion(funcion7, 0.0, 1.0)
 val error7 = calcularError(0.785398, resultado7)
 
