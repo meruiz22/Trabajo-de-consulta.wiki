@@ -34,7 +34,7 @@ integracion creada en el paso 1.
 ![image](https://github.com/user-attachments/assets/b055347a-f14d-4e04-8d2e-390302be8792)
 
  ```scala
-val f1: Double => Double = x => -x * x + 8 * x - 12
+val funcion1 = (x: Double) => -x * x + 8 * x - 12
 ```
 ![image](https://github.com/user-attachments/assets/f222bd57-8131-4a93-a06d-091594ff2244)
 
@@ -54,3 +54,16 @@ val funcion4 = (x: Double) => (2 * x + 1) / (x * x + x)
  ```scala
 val funcion5 = (x: Double) => Math.exp(x)
 ```
+![image](https://github.com/user-attachments/assets/bfab4311-606e-44ac-a144-cb05e891582b)
+ ```scala
+val funcion6 = (x: Double) => 1 / (x - 1)
+```
+![image](https://github.com/user-attachments/assets/a2616305-0006-4beb-bd0e-d2efc24394fb)
+ ```scala
+val funcion7 = (x: Double) => 1 / (1 + x * x)
+```
+
+3. Calcula el error que se presenta en cada aproximación. El error es igual al valor
+absoluto de la resta entre el valor esperado y el valor obtenido, así:
+![image](https://github.com/user-attachments/assets/ae21e864-0bed-459f-8883-2ec4bbf990b5)
+Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
