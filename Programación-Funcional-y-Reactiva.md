@@ -79,6 +79,7 @@ def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
 ## Funcion 
 
  ```scala
+// Integración Simpson 1/3
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   val xar = (a + b) / 2.0
   (b - a)* (f(a) + 4 * f(xar) + f(b))/6.0
