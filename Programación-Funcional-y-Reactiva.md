@@ -75,3 +75,46 @@ def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
   math.abs(valorEsperado - valorObtenido)
 }
 ```
+
+## Funcion 
+
+ ```scala
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  val xar = (a + b) / 2.0
+  (b - a)* (f(a) + 4 * f(xar) + f(b))/6.0
+}
+
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+
+val funcion1 = (x: Double) => -x * x + 8 * x - 12
+val resultado1 = integracion(funcion1, 3.0, 5.0)
+val error1 = calcularError(7.33, resultado1)
+
+val funcion2 = (x: Double) => 3 * x * x
+val resultado2 = integracion(funcion2, 0.0, 2.0)
+val error2 = calcularError(8.0, resultado2)
+println(f"Integral 2: Aproximación = $resultado2%.5f, Error = $error2%.5f")
+
+val funcion3 = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4)
+val resultado3 = integracion(funcion3, -1.0, 1.0)
+val error3 = calcularError(3.333, resultado3)
+
+val funcion4 = (x: Double) => (2 * x + 1) / (x * x + x)
+val resultado4 = integracion(funcion4, 1.0, 2.0)
+val error4 = calcularError(1.09861, resultado4)
+
+val funcion5 = (x: Double) => Math.exp(x)
+val resultado5 = integracion(funcion5, 0.0, 1.0)
+val error5 = calcularError(1.71828, resultado5)
+
+val funcion6 = (x: Double) => 1 / (x - 1)
+val resultado6 = integracion(funcion6, 2.0, 3.0)
+val error6 = calcularError(0.828427, resultado6)
+
+val funcion7 = (x: Double) => 1 / (1 + x * x)
+val resultado7 = integracion(funcion7, 0.0, 1.0)
+val error7 = calcularError(0.785398, resultado7)
+
+```
