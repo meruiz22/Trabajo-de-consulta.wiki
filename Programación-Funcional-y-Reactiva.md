@@ -50,4 +50,7 @@ val funcion3 = (x: Double) => x + 2 * x * x - Math.pow(x, 3) + 5 * Math.pow(x, 4
  ```scala
 val funcion4 = (x: Double) => (2 * x + 1) / (x * x + x)
 ```
-
+![image](https://github.com/user-attachments/assets/80524f31-d3ef-4eb6-b61c-88eb02891ff2)
+ ```scala
+val funcion5 = (x: Double) => Math.exp(x)
+```
