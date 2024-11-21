@@ -34,7 +34,7 @@ integracion creada en el paso 1.
 ![image](https://github.com/user-attachments/assets/b055347a-f14d-4e04-8d2e-390302be8792)
 
  ```scala
-val funcion1 = (x: Double) => -x * x + 8 * x - 12
+val funcion1= (x: Double) => -x * x + 8 * x - 12
 ```
 ![image](https://github.com/user-attachments/assets/f222bd57-8131-4a93-a06d-091594ff2244)
 
