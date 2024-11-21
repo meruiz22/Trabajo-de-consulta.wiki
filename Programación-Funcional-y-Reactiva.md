@@ -13,12 +13,12 @@ Un ejemplo de aproximación es el siguiente:
 ![image](https://github.com/user-attachments/assets/11930fe8-1c30-4d69-8891-0fb3195e56d6)
 
 Utilizando los conceptos expuestos anteriormente debe: 
-Crear una función con nombre (integración) que use el método de Simpson para
-calcular el valor aproximado de cualquier función . Se recomienda analizar lo
-siguiente:
-### 1. El tipo de dato que devolverá la función integración 
+
+### Crear una función con nombre (integración) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda
+analizar lo siguiente:
+#### 1. El tipo de dato que devolverá la función integración 
 El tipo de valor que devuelve la función es un Double  
-### 2. ¿Cuáles son los parámetros que recibe la función?  
+#### 2. ¿Cuáles son los parámetros que recibe la función?  
 Los parámetros que que recibe la función es una función y dos valores de tipos double 
 
  ```scala
@@ -28,7 +28,7 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 }
 ```
 
-2. Aproxima el valor de las siguientes integrales definidas usando la función
+### 2. Aproxima el valor de las siguientes integrales definidas usando la función
 integracion creada en el paso 1.
 
 ![image](https://github.com/user-attachments/assets/b055347a-f14d-4e04-8d2e-390302be8792)
