@@ -17,10 +17,8 @@ Crear una función con nombre (integración) que use el método de Simpson para
 calcular el valor aproximado de cualquier función . Se recomienda analizar lo
 siguiente:
 1. El tipo de dato que devolverá la función integración
-
 El tipo de valor que devuelve la función es un Double  
 2. ¿Cuáles son los parámetros que recibe la función? 
-
 Los parámetros que que recibe la función es una función y dos valores de tipos double 
 
  ```scala
