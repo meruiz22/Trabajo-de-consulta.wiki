@@ -67,4 +67,11 @@ val funcion7 = (x: Double) => 1 / (1 + x * x)
 absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
 ![image](https://github.com/user-attachments/assets/ae21e864-0bed-459f-8883-2ec4bbf990b5)
+
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
+
+ ```scala
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
